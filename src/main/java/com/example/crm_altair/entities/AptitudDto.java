@@ -1,4 +1,4 @@
-package com.example.crm_altair.entities;
+	package com.example.crm_altair.entities;
 
 import jakarta.persistence.*;
 

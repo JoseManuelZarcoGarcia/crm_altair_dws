@@ -7,6 +7,8 @@ import jakarta.persistence.*;
 @Table(name = "familias", schema = "patata", uniqueConstraints = {@UniqueConstraint( name ="",columnNames ="" )} )	
 
 public class AptitudDto {
+	
+	//Atributos
 
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
@@ -25,6 +27,8 @@ public class AptitudDto {
     private ProfesorDto profesor;
     
     
+    //Constructores
+    
     public AptitudDto() {}
     
     public AptitudDto(Long idAptitud, String descripcion, AlumnoDto alumno, ProfesorDto profesor) {
@@ -34,6 +38,9 @@ public class AptitudDto {
 		this.alumno = alumno;
 		this.profesor = profesor;
 	}
+    
+    
+  //Getters and setters
 
 	public Long getIdAptitud() {
 		return idAptitud;

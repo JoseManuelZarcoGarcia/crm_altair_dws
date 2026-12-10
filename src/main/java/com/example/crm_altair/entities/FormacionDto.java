@@ -45,6 +45,8 @@ public class FormacionDto {
 	    private ProfesorDto profesor;
 	
 	//Constructores
+	    
+	public FormacionDto(){}
 	
 	public FormacionDto(Long idFormacion, String nombreCentro, String ciudad, String titulacion, LocalDate fechaInicio,
 			LocalDate fechaFin, boolean estaEnCurso, AlumnoDto alumno, ProfesorDto profesor) {

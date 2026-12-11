@@ -39,6 +39,28 @@
       <p>TRAYECTORIA</p>
       <h1>Experiencia laboral</h1>
       <button>+ Añadir experiencia</button>
+      <div>
+      	<form th:action="@{/alumnos/guardar}" th:object="${ExperienciaDto}" method="post">
+	      	<label>Empresa</label>
+		    <input type="text" th:field="*{nombre}"><br>
+		    
+		    <label>Puesto</label>
+		    <input type="text" th:field="puesto"><br>
+		    
+		    <label>Fecha de inicio</label>
+		    <input type="date" th:field="*{fechaInicio}"><br>
+		    
+		    <label>Fecha de fin</label>
+		    <input type="date" th:field="fechaFin"><br>
+		    
+		    <label>Funciones realizadas</label>
+		    <input type="text" th:field="*{nombre}"><br>
+		    
+		    <button>Cancelar</button>
+	        <button>Guardar experiencia</button>
+     	 </form>
+      </div>
+
 
       <div class="experiencia-1">
         <details class="faq-item">
@@ -59,6 +81,27 @@
       <p>FORMACIÓN</p>
       <h1>Titulaciones</h1>
       <button>+ Añadir titulación</button>
+      <div>
+      	<form th:action="@{/alumnos/guardar}" th:object="${alumno}" method="post">
+	      	<label>Empresa</label>
+		    <input type="text" th:field="*{nombre}"><br>
+		    
+		    <label>Puesto</label>
+		    <input type="text" th:field="*{nombre}"><br>
+		    
+		    <label>Fecha de inicio</label>
+		    <input type="date" th:field="*{fechaNacimiento}"><br>
+		    
+		    <label>Fecha de fin</label>
+		    <input type="date" th:field="*{fechaNacimiento}"><br>
+		    
+		    <label>Funciones realizadas</label>
+		    <input type="text" th:field="*{nombre}"><br>
+		    
+		    <button>Cancelar</button>
+	        <button>Guardar titulación</button>
+     	 </form>
+      </div>
 
       <div class="titulaciones-1">
         <details class="faq-item">

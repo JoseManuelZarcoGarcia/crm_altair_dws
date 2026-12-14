@@ -24,7 +24,7 @@
       <h1>Datos personales</h1>
       <p>Datos del centro</p>
        <img src="" alt="Foto cv">
-      <form>
+      <form th:action="@{/alumnos/guardar}" th:object="${ExperienciaDto}" method="get">
         <label>Nombre completo</label><br><input type="text">
         <br>
         <label>Correo electronico</label><br><input type="text">
@@ -54,7 +54,7 @@
 		    <input type="date" th:field="fechaFin"><br>
 		    
 		    <label>Funciones realizadas</label>
-		    <input type="text" th:field="*{nombre}"><br>
+		    <input type="text" th:field="*{descripcion}"><br>
 		    
 		    <button>Cancelar</button>
 	        <button>Guardar experiencia</button>
